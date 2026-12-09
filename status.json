@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T08:16:05.231425+08:00",
+  "updated": "2026-12-09T09:10:16.485263+08:00",
   "funds": {
     "007194": {
       "code": "007194",
@@ -9,7 +9,7 @@
       "latestNAV": 1.2265,
       "records": 1748,
       "daysSinceUpdate": 1,
-      "changed": true,
+      "changed": false,
       "message": "NAV is fresh"
     },
     "163406": {
@@ -20,7 +20,7 @@
       "latestNAV": 1.9846,
       "records": 4037,
       "daysSinceUpdate": 1,
-      "changed": true,
+      "changed": false,
       "message": "NAV is fresh"
     }
   }
