@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-11T14:44:58.095498+08:00",
+  "updated": "2026-12-12T14:41:55.995785+08:00",
   "funds": {
     "007194": {
       "code": "007194",
       "name": "长城短债A",
       "status": "ok",
-      "latestDate": "2026-12-10",
-      "latestNAV": 1.2261,
-      "records": 1750,
-      "daysSinceUpdate": 1,
+      "latestDate": "2026-12-11",
+      "latestNAV": 1.2257,
+      "records": 1751,
+      "daysSinceUpdate": 0,
       "changed": true,
       "message": "NAV is fresh"
     },
@@ -16,10 +16,10 @@
       "code": "163406",
       "name": "兴全合润混合A",
       "status": "ok",
-      "latestDate": "2026-12-10",
-      "latestNAV": 1.9825,
-      "records": 4039,
-      "daysSinceUpdate": 1,
+      "latestDate": "2026-12-11",
+      "latestNAV": 1.9679,
+      "records": 4040,
+      "daysSinceUpdate": 0,
       "changed": true,
       "message": "NAV is fresh"
     }
