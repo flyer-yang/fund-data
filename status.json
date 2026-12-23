@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-23T03:59:17.321005+08:00",
+  "updated": "2026-12-24T03:40:35.966950+08:00",
   "funds": {
     "007194": {
       "code": "007194",
       "name": "长城短债A",
       "status": "ok",
-      "latestDate": "2026-12-22",
-      "latestNAV": 1.2178,
-      "records": 1758,
+      "latestDate": "2026-12-23",
+      "latestNAV": 1.2172,
+      "records": 1759,
       "daysSinceUpdate": 1,
       "changed": true,
       "message": "NAV is fresh"
@@ -16,9 +16,9 @@
       "code": "006484",
       "name": "广发中债1-3年国开债指数A",
       "status": "ok",
-      "latestDate": "2026-12-22",
-      "latestNAV": 1.065,
-      "records": 1970,
+      "latestDate": "2026-12-23",
+      "latestNAV": 1.0655,
+      "records": 1971,
       "daysSinceUpdate": 1,
       "changed": true,
       "message": "NAV is fresh"
@@ -27,9 +27,9 @@
       "code": "163406",
       "name": "兴全合润混合A",
       "status": "ok",
-      "latestDate": "2026-12-22",
-      "latestNAV": 1.9581,
-      "records": 4047,
+      "latestDate": "2026-12-23",
+      "latestNAV": 1.9274,
+      "records": 4048,
       "daysSinceUpdate": 1,
       "changed": true,
       "message": "NAV is fresh"
